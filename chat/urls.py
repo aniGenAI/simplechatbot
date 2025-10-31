@@ -1,6 +1,7 @@
 from django.urls import path
-from .views import chat_view
+from . import views
 
 urlpatterns = [
-    path('chat/', chat_view, name='chat'),
+    path('chat/', views.chat, name='chat'),
+    path("chat/stream/", views.chat_stream, name="chat_stream"),
 ]
